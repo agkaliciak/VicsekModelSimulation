@@ -59,7 +59,7 @@ python wizualizacja.py
 python eksperymenty.py szybki    # także: sredni, pelny
 ```
 
-Wyniki trafiają do `dane_<tryb>.json`, więc przerwane obliczenia można wznowić. Po zakończeniu powstają pliki `fig1.png`, `fig2a.png`, `fig2b.png`, `fig3a.png` i `fig3b.png`.
+Wyniki trafiają do `dane_<tryb>.json`. Po zakończeniu powstają pliki `fig1.png`, `fig2a.png`, `fig2b.png`, `fig3a.png` i `fig3b.png`.
 
 ### Wykresy o przejściu chaos → porządek
 
@@ -68,20 +68,8 @@ python wykresy_porzadek.py                    # domyślny plik z danymi
 python wykresy_porzadek.py dane_sredni.json   # wybrany plik
 ```
 
-## Scenariusz pokazu (propozycja)
-
-1. Przycisk **(b)**: mała gęstość i mały szum, powstają grupy.
-2. Przycisk **(d)**: duża gęstość i mały szum, wszyscy lecą razem.
-3. Powolne zwiększanie `η`: porządek zanika.
-
-## Uwagi do porównania z artykułem
+## Uwagi
 
 - Artykuł nie podaje liczby kroków symulacji, więc dokładna zgodność punktów nie jest gwarantowana.
 - Wykładniki (w artykule β = 0,45 ± 0,07 i δ = 0,35 ± 0,06) silnie zależą od wyboru punktu krytycznego.
-- Fig. 3(a) w artykule ma w podpisie ρ = 0,4, ale parametry z Fig. 2(a) dają ρ ≈ 4. Prawdopodobnie to literówka.
 
-## Stan projektu
-
-- Dane w `dane_sredni.json` są niepełne i liczone z różną długością uśredniania. Do prezentacji warto przeliczyć wszystko jednym trybem.
-- Rysowanie wykresów w `eksperymenty.py` i `wykresy_porzadek.py` nie zostało jeszcze przetestowane.
-- Animacja wymaga sprawdzenia na komputerze z ekranem.
